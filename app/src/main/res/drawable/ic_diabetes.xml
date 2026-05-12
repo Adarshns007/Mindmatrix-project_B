@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Sugar / glucose drop -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M12,3L2,12h3v8h6v-5h2v5h6v-8h3L12,3zM13,13h-2v-2h2v2z"/>
+    <!-- Plus for medical -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M19,3h-2v2h-2v2h2v2h2V7h2V5h-2z"/>
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Spine / vertebrae column -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M11,2h2v3h-2zM11,7h2v3h-2zM11,12h2v3h-2zM11,17h2v3h-2zM7,3h3v2H7zM14,3h3v2h-3zM7,8h3v2H7zM14,8h3v2h-3zM7,13h3v2H7zM14,13h3v2h-3zM7,18h3v2H7zM14,18h3v2h-3z"/>
+</vector>

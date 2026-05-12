@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Snake body curve -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22l1,-2.3A4.49,4.49 0,0 0,8 20C19,20 22,3 22,3C21,6 14,10.5 14,14c0,1.1 0.83,2 1.95,2 1.28,0 2.35,-1.15 2.35,-2.55 0,-1.55 -1.42,-2.45 -1.42,-2.45M12.5,15.5l-0.5,0.5C10.5,17.5 9,18 7.5,18c-0.9,0 -1.8,-0.25 -2.5,-0.65L3,19l1.5,2L6,20l1.5,2L9,21l1.5,1.5L12,21l1,-2z"/>
+</vector>

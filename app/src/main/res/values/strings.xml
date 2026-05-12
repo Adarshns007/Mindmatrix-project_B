@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pratham Chikitse</string>
+    <string name="app_name_kannada">ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
+    <string name="tagline">Emergency First Aid Guide</string>
+    <string name="works_offline">Works Offline • ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯ</string>
+    <string name="audio_on">🔊 Audio ON</string>
+    <string name="audio_off">🔇 Audio OFF</string>
+    <string name="call_108">Call 108</string>
+    <string name="hospital_finder">Hospital Finder</string>
+</resources>
